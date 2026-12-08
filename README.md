@@ -24,6 +24,12 @@
 
 **Инструменты:** Python · pandas · NumPy · scikit-learn · CatBoost · FastAPI · SQL · Docker · Git. Для LLM-задач: sentence-transformers, FAISS, Ollama. Есть учебная база C# / WPF / MVVM.
 
+## Обучение и эксперименты
+
+**ИТ-Академия ТУСУРа, 2026 · 262 часа** — «Искусственный интеллект. Алгоритмы машинного обучения на языке Python».
+
+В **[it-academy-ml](https://github.com/Matveycoolking/it-academy-ml)** собрал семь учебных работ: подготовка данных, логистическая регрессия, KNN, Random Forest, кластеризация магазинов, DCGAN на PyTorch и LLM-суммаризация. Внутри — ноутбуки, исходные Colab-ссылки и [разбор ограничений экспериментов](https://github.com/Matveycoolking/it-academy-ml/blob/main/docs/REVIEW.md).
+
 ## Ещё немного практики
 
 - **[«Прогрессоры» · System Hack](https://github.com/Matveycoolking/hackaton)** — командный навигатор самообразования: поиск курсов через Stepik API, подбор по бюджету, FastAPI и Streamlit.
