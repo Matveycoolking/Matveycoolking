@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Matvey Zagirov — Python, Machine Learning, LLM. From data to a service you can use." width="100%" />
+<img src="assets/hero-gold.png" alt="Матвей Загиров — разработка на Python, машинное обучение и LLM. От данных к работающим сервисам." width="100%" />
 
 # Привет, я Матвей
 
@@ -6,7 +6,7 @@
 
 Ищу практику в **феврале 2027** в команде Python / ML / LLM.
 
-[Telegram](https://t.me/hurtzlk) · [Email](mailto:Matvey.zagirov@inbox.ru)
+[**Резюме · PDF**](docs/resume-matvey-zagirov.pdf) · [Скачать резюме](https://raw.githubusercontent.com/Matveycoolking/Matveycoolking/main/docs/resume-matvey-zagirov.pdf) · [Telegram](https://t.me/hurtzlk) · [Email](mailto:Matvey.zagirov@inbox.ru)
 
 ## Три проекта, с которых стоит начать
 
@@ -15,6 +15,28 @@
 | **[Покупательское намерение](https://github.com/Matveycoolking/online_shoppe_predict)** | ML на 12 330 сессиях: сравнение моделей, feature engineering, оценка дисбаланса, FastAPI и Docker Compose. | [Эксперименты и результаты](https://github.com/Matveycoolking/online_shoppe_predict/blob/main/docs/RESULTS.md) |
 | **[TaskFlow FAQ · локальный RAG](https://github.com/Matveycoolking/LLM--RAG)** | Ответы по Markdown-документам: multilingual embeddings → FAISS → Ollama. API возвращает найденные источники. | [Поиск и чанкинг](https://github.com/Matveycoolking/LLM--RAG/blob/main/app/rag.py) |
 | **[Альфа-Банк × ТУСУР · Data Bootcamp](https://github.com/Matveycoolking/alfa-data-bootcamp)** | Командный кейс: RAW → STAGE → MART, Spark SQL, качество данных, SVD, LLM-разметка и Superset. **2-е место команды.** | [Разбор трёх кейсов](https://github.com/Matveycoolking/alfa-data-bootcamp#три-кейса) |
+
+## Закрытые проекты
+
+Здесь — краткие описания инженерных задач. Исходники и внутренние материалы остаются в приватных репозиториях.
+
+### RAG по аудио и текстовым материалам
+
+Подготовка медиакорпуса, транскрибация, локальные E5-эмбеддинги, поиск в Qdrant и отбор контекста для ответа с источниками. Интерфейс — Telegram и FastAPI Mini App. В проекте есть оценка поиска через Hit@K и MRR; её результаты относятся к внутреннему набору вопросов.
+
+**Что могу разобрать на интервью:** путь от исходного материала до найденного фрагмента, причины ошибок retrieval и различие между качеством поиска и достоверностью ответа.
+
+### Telegram-сервис анализа фотографий товаров
+
+Разрабатываю MVP для предварительного разбора фотографий брендовой одежды и обуви: сценарий сбора снимков, хранение заявок и результатов, вызов мультимодальной модели и проверка структуры ответа. Python, aiogram, FastAPI, PostgreSQL, SQLAlchemy / Alembic и Docker Compose. В коде предусмотрены обработка сбоев внешнего API и повторные попытки.
+
+**Что могу разобрать на интервью:** асинхронный сценарий бота, состояния заявки, модель данных и валидация AI-результата. Это прототип; точность определения подлинности и промышленная эксплуатация не заявляются.
+
+### Сайт клуба самбо «Кристалл»
+
+Самостоятельный веб-проект для клуба, в котором тренируюсь: адаптивные страницы, пошаговый подбор занятий и электронные книжки воспитанников. HTML, CSS и JavaScript; сведения о занятиях и спортсменах собираются из общих источников данных. [Открыть демо](https://kristall-sambo.vercel.app/).
+
+**Что могу разобрать на интервью:** организацию интерфейса и данных, сохранение выбора в URL и адаптацию под разные экраны. В демо используются примерные данные; подбор занятий не отправляет заявку в backend.
 
 ## Как я подхожу к проектам
 
@@ -33,7 +55,6 @@
 ## Ещё немного практики
 
 - **[«Прогрессоры» · System Hack](https://github.com/Matveycoolking/hackaton)** — командный навигатор самообразования: поиск курсов через Stepik API, подбор по бюджету, FastAPI и Streamlit.
-- **[«Кристалл» · демо сайта клуба самбо](https://kristall-sambo.vercel.app/)** — адаптивный интерфейс, подбор занятий и электронные книжки воспитанников. Код остаётся закрытым; демоданные обозначены в проекте.
 - **Победа в основном треке «СберТех: Лаборатория решений»** — командный образовательный сервис по финансовой грамотности для старшего поколения. [Итоги ТУСУРа](https://tusur.ru/ru/novosti-i-meropriyatiya/novosti/prosmotr/-/novost-kak-v-tusure-gotovyat-studentov-k-realnym-zadacham-otrasli).
 
 За пределами кода — самбо, КМС. Тренируюсь с детства; отсюда и личный интерес к проекту «Кристалл».
