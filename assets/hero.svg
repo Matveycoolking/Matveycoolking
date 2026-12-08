@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Matvey Zagirov — Python, ML and LLM</title>
+<desc id="desc">From data to models to services. Selected engineering projects.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#243142" stroke-width="0.7"/></pattern></defs>
+<rect width="1200" height="340" rx="18" fill="#0c1522"/><rect width="1200" height="340" rx="18" fill="url(#grid)" opacity="0.6"/>
+<path d="M34 28 H1166" stroke="#344255"/><circle cx="48" cy="28" r="4" fill="#b9ec66"/>
+<text x="52" y="72" fill="#b9ec66" font-size="14" font-family="monospace" letter-spacing="3">MATVEYCOOLKING / SELECTED WORK</text>
+<text x="48" y="143" fill="#f2f6fa" font-size="58" font-weight="700" font-family="Segoe UI,Arial,sans-serif">Matvey Zagirov</text>
+<text x="52" y="184" fill="#a8b8cb" font-size="23" font-family="Segoe UI,Arial,sans-serif">Python · Machine Learning · LLM</text>
+<text x="52" y="250" fill="#f2f6fa" font-size="21" font-family="Segoe UI,Arial,sans-serif">From data to a service you can use.</text>
+<text x="52" y="294" fill="#8799ad" font-size="13" font-family="monospace">TUSUR / TOMSK / INTERNSHIP · FEB 2027</text>
+<g transform="translate(735 104)"><path d="M0 26 H360 M0 26 V133 H360" fill="none" stroke="#526a80" stroke-width="2"/>
+<g fill="#102535" stroke="#477280"><rect width="102" height="54" rx="10"/><rect x="129" width="102" height="54" rx="10"/><rect x="258" width="102" height="54" rx="10"/></g>
+<g fill="#b9ec66" font-size="15" font-family="monospace" text-anchor="middle"><text x="51" y="33">DATA</text><text x="180" y="33">MODEL</text><text x="309" y="33">SERVICE</text></g>
+<g fill="#0c1522" stroke="#b9ec66"><circle cx="0" cy="133" r="5"/><circle cx="180" cy="133" r="5"/><circle cx="360" cy="133" r="5"/></g>
+<g fill="#8799ad" font-family="monospace" font-size="12"><text x="0" y="173">01 / PREPARE</text><text x="132" y="173">02 / EVALUATE</text><text x="273" y="173">03 / DELIVER</text></g></g>
+</svg>
